@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://openprediction.dev/schemas/market.json",
+  "title": "Market Definition",
+  "description": "Schema for OpenPrediction market definitions",
+  "type": "object",
+  "required": [
+    "title",
+    "outcomes",
+    "resolution_source",
+    "resolution_criteria",
+    "oracle_sources",
+    "resolution_deadline"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 200,
+      "description": "Clear, concise market question"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 2000,
+      "description": "Full context and edge case definitions"
+    },
+    "outcomes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 10,
+      "items": { "type": "string" },
+      "description": "Possible outcomes (e.g., Yes, No)"
+    },
+    "resolution_source": {
+      "oneOf": [
+        { "type": "string" },
+        { "type": "array", "items": { "type": "string" } }
+      ],
+      "description": "URL(s) or official source identifiers"
+    },
+    "resolution_criteria": {
+      "type": "string",
+      "maxLength": 500,
+      "description": "Exact condition for resolution"
+    },
+    "oracle_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "Named sources (e.g., Federal Reserve, Bloomberg)"
+    },
+    "resolution_deadline": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 deadline for resolution"
+    },
+    "dispute_window": {
+      "type": "string",
+      "default": "24 hours",
+      "description": "Duration for dispute challenges"
+    },
+    "creator_metadata": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "contact": { "type": "string" },
+        "reputation_id": { "type": "string" }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Category tags (e.g., politics, economics)"
+    }
+  },
+  "additionalProperties": false
+}

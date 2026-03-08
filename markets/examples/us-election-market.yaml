@@ -1,0 +1,33 @@
+title: "Will the Democratic nominee win the 2028 US Presidential election?"
+description: |
+  Resolves based on official certification by Congress (January 2029).
+  Source: Congress certification, as reported by major wire services.
+  Edge cases: contingent election, certification disputes resolved per Congress.
+
+outcomes:
+  - Yes
+  - No
+
+resolution_source:
+  - "https://www.congress.gov"
+  - "https://www.reuters.com"
+  - "https://www.bloomberg.com"
+
+resolution_criteria: "Congress certifies Electoral College results; Democratic nominee wins majority of electoral votes"
+
+oracle_sources:
+  - "Congress (official certification)"
+  - "Reuters"
+  - "Bloomberg"
+  - "Associated Press"
+
+resolution_deadline: "2029-01-20T12:00:00Z"
+dispute_window: "72 hours"
+
+creator_metadata:
+  name: "OpenPrediction"
+  contact: "governance@openprediction.dev"
+
+tags:
+  - politics
+  - us-election

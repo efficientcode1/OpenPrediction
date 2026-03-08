@@ -1,0 +1,33 @@
+# Template: Tech Product Launch Market
+# Copy and customize for technology/product launch markets
+
+title: "Will [COMPANY] launch [PRODUCT] by [DEADLINE]?"
+description: |
+  Resolves based on official company announcement or major tech press.
+  "Launch" defined as: [PRECISE DEFINITION - e.g., general availability, press release]
+  Edge cases: soft launch, beta, cancellation
+
+outcomes:
+  - Yes
+  - No
+
+resolution_source:
+  - "[COMPANY_OFFICIAL_SITE]"
+  - "[TECH_PRESS]"
+
+resolution_criteria: "Official announcement from [COMPANY] or confirmed report from [SOURCE]"
+
+oracle_sources:
+  - "[Company Official]"
+  - "TechCrunch"
+  - "Reuters"
+
+resolution_deadline: "YYYY-MM-DDTHH:MM:00Z"
+dispute_window: "24 hours"
+
+creator_metadata:
+  name: "[Creator Name]"
+  contact: "[Contact]"
+
+tags:
+  - technology

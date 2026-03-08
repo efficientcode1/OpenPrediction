@@ -1,0 +1,32 @@
+title: "Will the US Federal Reserve cut rates before June 2026?"
+description: |
+  Resolves based on official Federal Reserve FOMC decisions.
+  A "rate cut" means any decrease in the target range for the federal funds rate.
+  Source: Federal Reserve press releases.
+  Edge cases: no meeting before June 2026 resolves No; emergency inter-meeting cut counts as Yes.
+
+outcomes:
+  - Yes
+  - No
+
+resolution_source:
+  - "https://www.federalreserve.gov"
+  - "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+
+resolution_criteria: "Official Federal Reserve announcement of a rate cut (decrease in target range) before 2026-06-30"
+
+oracle_sources:
+  - "Federal Reserve"
+  - "Bloomberg"
+  - "Reuters"
+
+resolution_deadline: "2026-06-30T23:59:59Z"
+dispute_window: "24 hours"
+
+creator_metadata:
+  name: "OpenPrediction"
+  contact: "governance@openprediction.dev"
+
+tags:
+  - economics
+  - fed

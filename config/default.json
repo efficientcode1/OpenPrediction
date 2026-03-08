@@ -1,0 +1,20 @@
+{
+  "polymarket": {
+    "gamma_api": "https://gamma-api.polymarket.com",
+    "clob_api": "https://clob.polymarket.com",
+    "chain_id": 137
+  },
+  "oracle": {
+    "consensus_threshold": 0.8,
+    "fetch_timeout_ms": 10000
+  },
+  "monitoring": {
+    "low_liquidity_threshold": 1000,
+    "volume_spike_multiplier": 5
+  },
+  "governance": {
+    "dispute_window_hours": 24,
+    "voting_period_hours": 48,
+    "quorum_ratio": 0.67
+  }
+}

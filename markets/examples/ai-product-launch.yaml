@@ -1,0 +1,33 @@
+title: "Will OpenAI release GPT-6 for general availability before December 2026?"
+description: |
+  Resolves based on official OpenAI announcement or major tech press confirmation.
+  "General availability" = public release (not limited beta, not waitlist-only).
+  Source: OpenAI blog, OpenAI API docs, TechCrunch, Reuters.
+  Edge cases: API-only release counts; enterprise-only does not count.
+
+outcomes:
+  - Yes
+  - No
+
+resolution_source:
+  - "https://openai.com/blog"
+  - "https://techcrunch.com"
+  - "https://www.reuters.com"
+
+resolution_criteria: "OpenAI announces GPT-6 general availability (public access) before 2026-12-31"
+
+oracle_sources:
+  - "OpenAI (official)"
+  - "TechCrunch"
+  - "Reuters"
+
+resolution_deadline: "2026-12-31T23:59:59Z"
+dispute_window: "24 hours"
+
+creator_metadata:
+  name: "OpenPrediction"
+  contact: "governance@openprediction.dev"
+
+tags:
+  - technology
+  - ai

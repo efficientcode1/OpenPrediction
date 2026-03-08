@@ -1,0 +1,32 @@
+# Template: Political Event Market
+# Copy and customize for political prediction markets
+
+title: "Will [EVENT/DECISION] occur by [DEADLINE]?"
+description: |
+  This market resolves based on [OFFICIAL SOURCE].
+  Edge cases:
+  - [EDGE CASE 1]
+  - [EDGE CASE 2]
+
+outcomes:
+  - Yes
+  - No
+
+resolution_source:
+  - "[OFFICIAL_URL]"
+
+resolution_criteria: "Official announcement or publication from [SOURCE] confirming [EVENT]"
+
+oracle_sources:
+  - "[Primary Source]"
+  - "[Secondary Source]"
+
+resolution_deadline: "YYYY-MM-DDTHH:MM:00Z"
+dispute_window: "24 hours"
+
+creator_metadata:
+  name: "[Creator Name]"
+  contact: "[Contact]"
+
+tags:
+  - politics

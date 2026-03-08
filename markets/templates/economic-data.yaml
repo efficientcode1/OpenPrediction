@@ -1,0 +1,32 @@
+# Template: Economic Data Market
+# Copy and customize for economic indicator markets
+
+title: "Will [ECONOMIC_INDICATOR] [CONDITION] by [DEADLINE]?"
+description: |
+  Resolves based on [OFFICIAL DATA SOURCE].
+  Definition: [PRECISE DEFINITION]
+  Edge cases: [TIE-BREAKERS, REVISIONS]
+
+outcomes:
+  - Yes
+  - No
+
+resolution_source:
+  - "[BUREAU_OF_LABOR_STATS_OR_FED_URL]"
+
+resolution_criteria: "Official release from [SOURCE] showing [CONDITION] as of [DEADLINE]"
+
+oracle_sources:
+  - "[Federal Reserve / BLS / BEA]"
+  - "Bloomberg"
+  - "Reuters"
+
+resolution_deadline: "YYYY-MM-DDTHH:MM:00Z"
+dispute_window: "24 hours"
+
+creator_metadata:
+  name: "[Creator Name]"
+  contact: "[Contact]"
+
+tags:
+  - economics

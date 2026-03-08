@@ -1,0 +1,32 @@
+# Template: Sports Event Market
+# Copy and customize for sports prediction markets
+
+title: "Will [TEAM/PLAYER] [OUTCOME] in [EVENT]?"
+description: |
+  Resolves based on official [LEAGUE/ORGANIZATION] results.
+  Source: [OFFICIAL_LEAGUE_SITE]
+  Edge cases: postponement, cancellation, tie-breakers
+
+outcomes:
+  - Yes
+  - No
+
+resolution_source:
+  - "[OFFICIAL_LEAGUE_URL]"
+
+resolution_criteria: "Official result from [LEAGUE] as published on [SOURCE]"
+
+oracle_sources:
+  - "[League Official]"
+  - "ESPN"
+  - "Reuters"
+
+resolution_deadline: "YYYY-MM-DDTHH:MM:00Z"
+dispute_window: "24 hours"
+
+creator_metadata:
+  name: "[Creator Name]"
+  contact: "[Contact]"
+
+tags:
+  - sports
